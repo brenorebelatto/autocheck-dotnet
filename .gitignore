@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.opencode/
+ROTEIRO-VIDEO.md
+*.user
+*.suo
