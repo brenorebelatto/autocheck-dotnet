@@ -28,6 +28,12 @@ Ao final da vistoria, o sistema apresenta:
 
 Os dados são mantidos em memória durante a execução, permitindo registrar e consultar várias vistorias na mesma sessão.
 
+## Demonstração
+
+[![Assistir à demonstração](https://img.shields.io/badge/assistir-demonstração-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1HqsNRTBphvoevkVLHlxLUdbu0cS9DITQ/view?usp=drive_link)
+
+O vídeo apresenta o fluxo completo da aplicação, as principais decisões de orientação a objetos e a organização do código.
+
 ## Fluxo da aplicação
 
 ```text
